@@ -1,0 +1,8 @@
+process_variable,lag_seconds,correlation_with_future_bw,absolute_correlation,strength,explanation
+caliper,0,0.9982669546661593,0.9982669546661593,Very Strong,Higher Caliper is associated with Basis Weight that increases at the same time.
+stock_flow,15,0.9855248173938598,0.9855248173938598,Very Strong,Changes in Stock Flow show their strongest relationship with Basis Weight approximately 15 seconds later. Higher Stock Flow is associated with Basis Weight that increases.
+ash,5,0.9625513787782608,0.9625513787782608,Very Strong,Changes in Ash show their strongest relationship with Basis Weight approximately 5 seconds later. Higher Ash is associated with Basis Weight that increases.
+machine_speed,15,-0.9563270064959776,0.9563270064959776,Very Strong,Changes in Machine Speed show their strongest relationship with Basis Weight approximately 15 seconds later. Higher Machine Speed is associated with Basis Weight that decreases.
+filler_flow,15,0.956296321430923,0.956296321430923,Very Strong,Changes in Filler Flow show their strongest relationship with Basis Weight approximately 15 seconds later. Higher Filler Flow is associated with Basis Weight that increases.
+steam_pressure,10,0.9043640320818085,0.9043640320818085,Very Strong,Changes in Steam Pressure show their strongest relationship with Basis Weight approximately 10 seconds later. Higher Steam Pressure is associated with Basis Weight that increases.
+moisture,10,-0.8275854637292738,0.8275854637292738,Very Strong,Changes in Moisture show their strongest relationship with Basis Weight approximately 10 seconds later. Higher Moisture is associated with Basis Weight that decreases.
